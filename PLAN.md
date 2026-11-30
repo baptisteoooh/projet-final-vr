@@ -58,7 +58,23 @@ La scène `Main.unity` est assemblée à la fin, par une seule personne à la fo
 | Chambre | 4 × 4 | (0, 5) |
 | Salle de bain | 3 × 4 | (4, 5) |
 
-> Dimensions à confirmer par Baptiste une fois la structure posée — mettre ce tableau à jour.
+✅ **Structure construite** (branche `structure`) — prefab `Assets/Appartement/Prefabs/Appartement.prefab`.
+Sols : parquet (entrée, salon, chambre), carrelage (cuisine x 5→7, salle de bain).
+
+### Ouvertures (à respecter pour placer les meubles)
+
+| Élément | Mur | Position | Taille |
+|---|---|---|---|
+| Porte d'entrée | Sud (z = 0) | x 0,30 → 1,20 | 0,90 × 2,10 |
+| Porte entrée → salon | x = 1,5 | z 2,05 → 2,95 | 0,90 × 2,10 |
+| Porte entrée → chambre | z = 5 | x 0,30 → 1,20 | 0,90 × 2,10 |
+| Porte cuisine → salle de bain | z = 5 | x 5,05 → 5,95 | 0,90 × 2,10 |
+| Fenêtre salon | Sud (z = 0) | x 2,25 → 4,25 | 2,00 × 1,40, allège 0,90 |
+| Fenêtre cuisine | Est (x = 7) | z 1,75 → 3,25 | 1,50 × 1,40, allège 0,90 |
+| Fenêtre chambre | Nord (z = 9) | x 1,25 → 2,75 | 1,50 × 1,40, allège 0,90 |
+| Fenêtre salle de bain | Nord (z = 9) | x 5,10 → 5,90 | 0,80 × 0,60, allège 1,50 |
+
+Murs libres pour les gros meubles : salon mur nord (z = 5, x 1,6 → 5,0), salon mur ouest (x = 1,5, hors porte), chambre murs ouest et est, cuisine mur nord (z = 5, x 5,95 → 7).
 
 ## Liste des meubles (à compléter par Thomas)
 
@@ -115,3 +131,4 @@ Quand une partie est prête : sur GitHub → **Pull requests** → **New** → `
 |---|---|
 | 30/11 | Partir du projet Unity 6.3 URP + XR Interaction Toolkit (Starter Assets) |
 | 30/11 | Une branche par personne, scènes séparées, assemblage final dans `Main.unity` |
+| 30/11 | Plan validé (7 × 9 m, 4 pièces). Structure construite : sols téléportables, murs, plafond, fenêtres vitrées, 1 lumière par pièce |
