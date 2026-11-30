@@ -51,6 +51,45 @@ Références visuelles : couloirs jaunes à piliers, grande salle avec chaises d
 - **Nommage** : `PascalCase`, en français, sans accents ni espaces (`ChaiseBois`, `PileDeChaises`, `Lampadaire`)
 - **Tout objet réutilisable = un prefab**
 
+## Le plan (construit — branche `structure`)
+
+Prefab : `Assets/Structure/Prefabs/Structure.prefab`. Vue de dessus, nord en haut, 1 case = 3 × 3 m :
+
+```
+z=30 +---+---+---+---+---+---+---+---+---+---+
+     |                           |       |   |
+     +   o   o   o   +---+---+   +   +   +   +
+     |   SALLE A PILIERS     |       |   :   |
+     +   o   o   o   +   +   +---+   +   +   +
+     |               |   :       |   |       |
+     +   o   o   o   +   +---+   +   +---+   +
+     |                       :           :   |
+     +   +   +---+   +  -+   +---+---+-  +   +
+     |           |   |   :                   |
+z=15 +---+   +---+---+   +---+---+   +---+---+
+     | D>   LONG COULOIR EST-OUEST           |
+z=12 +---+---+   +---+---+   +---+---+   +---+
+     |   |       :   |   |                   |
+     +   +   +   +   +   +   +   +   +   +   +
+     |       |   |       |   GRANDE SALLE    |
+     +---+---+   +---+---+   +   VIDE    +   +
+     |       |           |   |  (chaises)    |
+     +   +   +  -+   +   +   +   +   +   +   +
+     |   |           :                       |
+z=0  +---+---+---+---+---+---+---+---+---+---+
+     x=0                                  x=30
+```
+
+`---` / `|` mur plein · `-  ` / `:` demi-mur (passage de 1,5 m) · `o` pilier · `D>` point de départ (regard vers l'est)
+
+- **Salle à piliers** (nord-ouest, x 0→12, z 18→30) : 9 piliers de 0,60 m
+- **Grande salle vide** (sud-est, x 18→30, z 0→12) : idéale pour les chaises dispersées et empilées
+- **Long couloir** (z 12→15) qui traverse tout l'espace
+- Le reste : labyrinthe de couloirs et de petites salles, avec des boucles et des culs-de-sac
+- **Néons** : 100 panneaux, dont 15 morts. 2 zones grésillent (script `NeonGresillant`)
+- **Ambiance** (réglée dans la scène, à reprendre dans `Main.unity`) : lumière ambiante jaune, brouillard jaune léger, pas de ciel
+- Les murs ont des **UV en mètres** : une texture avec un tiling de 1 = 1 répétition par mètre, pareil sur tous les murs
+
 ## Idées de décor (Thomas)
 
 | Objet | Détail | Interactif ? |
