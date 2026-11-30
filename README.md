@@ -1,6 +1,8 @@
 # Projet Final Unity — VR
 
-Projet de réalité virtuelle développé avec Unity.
+Projet de réalité virtuelle développé avec Unity : exploration des **Backrooms** (niveau jaune), un espace liminal de couloirs jaunes, de moquette humide et de néons qui grésillent.
+
+Voir [PLAN.md](PLAN.md) pour le concept, la répartition et les conventions.
 
 ## Prérequis
 
@@ -11,4 +13,4 @@ Projet de réalité virtuelle développé avec Unity.
 
 1. Cloner le dépôt
 2. Ouvrir le dossier avec Unity Hub (version ci-dessus)
-3. Ouvrir la scène `Assets/Scenes/SampleScene.unity`
+3. Ouvrir la scène `Assets/Scenes/Main.unity`

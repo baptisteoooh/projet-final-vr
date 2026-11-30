@@ -1,82 +1,70 @@
-# PLAN — Appartement moderne meublé (VR)
+# PLAN — Backrooms (niveau jaune) en VR
 
 Document de référence de l'équipe. **À lire avant de commencer, à mettre à jour quand une décision change.**
 
-## Le projet
+## Le concept
 
-Visite d'un appartement moderne meublé en réalité virtuelle. Le joueur peut :
-- se déplacer (marche continue + téléportation + rotation)
-- attraper et manipuler des objets (livres, tasses, coussins…)
-- interagir avec l'environnement (ouvrir des portes/tiroirs, allumer des lampes…)
+Exploration en réalité virtuelle d'un espace type **Backrooms**, le niveau « jaune » :
+papier peint jaune délavé, moquette humide, plafond en dalles avec des néons qui grésillent,
+couloirs et salles vides qui se ressemblent toutes.
 
-Rester **simple** : un appartement propre et cohérent vaut mieux qu'un appartement énorme et vide.
+- **Ambiance pesante** : liminale, silencieuse à part le bourdonnement des néons, éclairage plat et jaunâtre
+- **Objets aléatoires disposés çà et là** : chaises isolées, empilements, lampadaire seul, objets incongrus au mur
+- **Des chaises « buguées » qui traversent les murs**, le sol ou le plafond (comme un glitch)
+- **Exploration libre, pas de fin** : le joueur se balade et ressent l'ambiance
+- Taille : **30 × 30 m** (~900 m²), **plan fixe** dessiné (toujours le même)
+
+Références visuelles : couloirs jaunes à piliers, grande salle avec chaises dispersées et empilées, lampadaire isolé avec roues de gouvernail au mur.
 
 ## Répartition
 
-| Qui | Branche | Dossier | Scène de travail |
-|---|---|---|---|
-| Baptiste | `structure` | `Assets/Appartement/` | `Assets/Appartement/Scenes/Appartement.unity` |
-| Thomas | `meubles` | `Assets/Meubles/` | `Assets/Meubles/Scenes/Meubles_Test.unity` |
-| Les deux (fin) | `main` | `Assets/Scenes/` | `Assets/Scenes/Main.unity` |
+| Qui | Branche | Dossier | Scène de travail | Rôle |
+|---|---|---|---|---|
+| Baptiste | `structure` | `Assets/Structure/` | `Assets/Structure/Scenes/Structure.unity` | Le plan : murs, piliers, sol, plafond, néons et éclairage |
+| Thomas | `meubles` | `Assets/Meubles/` | `Assets/Meubles/Scenes/Meubles_Test.unity` | Les objets et meubles, les chaises buguées, les surfaces (papier peint, moquette, dalles), le décor |
+| Les deux (fin) | `main` | `Assets/Scenes/` | `Assets/Scenes/Main.unity` | Assemblage final |
 
 **Règle d'or : on ne modifie jamais une scène ou un dossier de l'autre.**
-La scène `Main.unity` est assemblée à la fin, par une seule personne à la fois.
 
-## Conventions (le « contrat » entre structure et meubles)
+### Les matériaux de surface (cas particulier)
+
+`Assets/Commun/Materials/Surfaces/` contient les matériaux utilisés par la structure :
+`PapierPeint`, `Moquette`, `DallesPlafond`, `Neon`, `NeonEteint`.
+
+- Ce sont des **couleurs unies provisoires**.
+- **Thomas en est responsable** : il les améliore (textures, normal maps, tiling) **sans les renommer ni les déplacer**.
+  La structure se met à jour automatiquement.
+- Baptiste ne les modifie plus.
+
+## Conventions (le « contrat » entre structure et décor)
 
 - **Échelle** : 1 unité Unity = 1 mètre
-- **Origine** : le coin intérieur sud-ouest de l'appartement est en (0, 0, 0). X = est, Z = nord, Y = haut
-- **Sol** : Y = 0
-- **Hauteur sous plafond** : 2,60 m
-- **Épaisseur des murs** : 0,15 m (intérieurs) / 0,25 m (extérieurs)
-- **Portes** : 0,90 m × 2,10 m (passage libre)
-- **Fenêtres** : allège à 0,90 m du sol, hauteur 1,40 m
-- **Pivot des meubles** : au sol, au centre de l'objet, face avant tournée vers +Z
-- **Nommage** : `PascalCase`, en français, sans accents ni espaces (`CanapeAngle`, `TableBasse`, `LampeSol`)
-- **Tout objet réutilisable = un prefab.** On place des prefabs dans les scènes, jamais des objets « en dur »
+- **Origine** : le coin intérieur sud-ouest de l'espace est en (0, 0, 0). X = est, Z = nord, Y = haut
+- **Emprise** : x 0 → 30, z 0 → 30
+- **Sol** : Y = 0 (moquette)
+- **Hauteur sous plafond** : 2,70 m
+- **Grille** : cases de 3 × 3 m (les murs suivent les lignes de la grille)
+- **Épaisseur des murs** : 0,20 m
+- **Piliers** : 0,60 × 0,60 m
+- **Néons** : un panneau au centre de chaque case, au plafond
+- **Pivot des objets** : au sol, au centre de l'objet, face avant tournée vers +Z
+- **Nommage** : `PascalCase`, en français, sans accents ni espaces (`ChaiseBois`, `PileDeChaises`, `Lampadaire`)
+- **Tout objet réutilisable = un prefab**
 
-## Plan de l'appartement (proposition, 7 × 9 m ≈ 60 m²)
+## Idées de décor (Thomas)
 
-```
- Z (nord)
- ↑
- 9 ┌──────────────┬──────────┐
-   │   Chambre    │   SdB    │
-   │   4 × 4      │  3 × 4   │
- 5 ├────┬─────────┴───┬──────┤
-   │    │             │      │
-   │Entrée Salon + cuisine ouverte
-   │ 1,5│     5,5 × 5        │
- 0 └────┴─────────────────────┘ → X (est)
-   0   1,5                    7
-```
-
-| Pièce | Dimensions (m) | Position (coin SO) |
+| Objet | Détail | Interactif ? |
 |---|---|---|
-| Entrée | 1,5 × 5 | (0, 0) |
-| Salon + cuisine ouverte | 5,5 × 5 | (1,5, 0) |
-| Chambre | 4 × 4 | (0, 5) |
-| Salle de bain | 3 × 4 | (4, 5) |
+| Chaises en bois | Isolées, renversées, au milieu des pièces | quelques-unes attrapables |
+| Chaises buguées | À moitié dans un mur, le sol ou le plafond | non (collider retiré) |
+| Pile de chaises | Empilement instable contre un mur | non |
+| Lampadaire | Seul dans un couloir, allumé | non |
+| Roues de gouvernail | Accrochées au mur, objet incongru | non |
+| Portes fermées | Plaquées sur un mur, ne mènent nulle part | poignée qui ne s'ouvre pas ? |
+| Cartons, prises électriques, taches d'humidité | Détails de remplissage | cartons attrapables |
+| Néons cassés | Panneau éteint ou suspendu | non |
 
-> Dimensions à confirmer par Baptiste une fois la structure posée — mettre ce tableau à jour.
-
-## Liste des meubles (à compléter par Thomas)
-
-| Pièce | Meuble | Interactif ? | Statut |
-|---|---|---|---|
-| Salon | Canapé | non | à faire |
-| Salon | Table basse | non | à faire |
-| Salon | Meuble TV + TV | bouton on/off | à faire |
-| Salon | Lampe sur pied | allumer/éteindre | à faire |
-| Cuisine | Plan de travail + placards | portes qui s'ouvrent | à faire |
-| Cuisine | Table + 2 chaises | non | à faire |
-| Cuisine | Tasses, assiettes | attrapables | à faire |
-| Chambre | Lit double | non | à faire |
-| Chambre | Bureau + chaise | non | à faire |
-| Chambre | Armoire | portes qui s'ouvrent | à faire |
-| Salle de bain | Lavabo + miroir | non | à faire |
-| Salle de bain | Douche | non | à faire |
-| Entrée | Porte d'entrée | s'ouvre | à faire |
+Pour les **chaises buguées** : pas de `Rigidbody`, et retirer ou réduire le `Collider` pour que le joueur ne se cogne pas dans la partie cachée.
 
 ## VR — ce qui est déjà en place
 
@@ -85,7 +73,7 @@ La scène `Main.unity` est assemblée à la fin, par une seule personne à la fo
 - **Sans casque** : le simulateur s'active tout seul en Play (souris + clavier). Les contrôles sont affichés dans le panneau d'aide en bas de l'écran de jeu
 - **Avec casque** : le simulateur se désactive tout seul
 - Pour qu'un objet soit **attrapable** : `Rigidbody` + `Collider` + composant `XR Grab Interactable`
-- Pour qu'un sol soit **téléportable** : composant `Teleportation Area` sur l'objet du sol
+- Pour qu'un sol soit **téléportable** : composant `Teleportation Area` avec le calque d'interaction **Teleport**
 
 ## Workflow Git (simple)
 
@@ -99,19 +87,20 @@ git merge main        # récupérer ce que l'autre a déjà fusionné
 Pendant / à la fin :
 ```
 git add .
-git commit -m "Ajout du mur nord du salon"
+git commit -m "Ajout des piliers de la grande salle"
 git push
 ```
 
 Quand une partie est prête : sur GitHub → **Pull requests** → **New** → `ta-branche` vers `main` → **Merge**.
 
 - Commits **petits et fréquents**, messages clairs en français
-- **Toujours fermer Unity ou sauvegarder la scène** avant un `git pull` / `git merge`
+- **Toujours sauvegarder la scène / fermer Unity** avant un `git pull`, `git merge` ou `git checkout`
 - Ne jamais commiter `Library/`, `Temp/`, `Logs/`, `UserSettings/` (déjà ignorés)
 
 ## Journal des décisions
 
 | Date | Décision |
 |---|---|
-| 30/11 | Partir du projet Unity 6.3 URP + XR Interaction Toolkit (Starter Assets) |
+| 30/11 | Projet Unity 6.3 URP + XR Interaction Toolkit (Starter Assets) |
 | 30/11 | Une branche par personne, scènes séparées, assemblage final dans `Main.unity` |
+| 30/11 | **Changement de concept** : l'appartement moderne est abandonné au profit des Backrooms (niveau jaune), 30 × 30 m, plan fixe, exploration libre sans fin |
