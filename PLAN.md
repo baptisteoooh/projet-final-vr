@@ -22,7 +22,7 @@ Références visuelles : couloirs jaunes à piliers, grande salle avec chaises d
 |---|---|---|---|---|
 | Baptiste | `structure` | `Assets/Structure/` | `Assets/Structure/Scenes/Structure.unity` | Le plan : murs, piliers, sol, plafond, néons et éclairage |
 | Thomas | `meubles` | `Assets/Meubles/` | `Assets/Meubles/Scenes/Meubles_Test.unity` | Les objets et meubles, les chaises buguées, les surfaces (papier peint, moquette, dalles), le décor |
-| Les deux (fin) | `main` | `Assets/Scenes/` | `Assets/Scenes/Main.unity` | Assemblage final |
+| Les deux (fin) | `main` | `Assets/Scenes/` | `Assets/Scenes/Main.unity` | Assemblage final : **fait**, c'est la scène du jeu |
 
 **Règle d'or : on ne modifie jamais une scène ou un dossier de l'autre.**
 
@@ -167,3 +167,4 @@ Quand une partie est prête : sur GitHub → **Pull requests** → **New** → `
 | 30/11 | **Changement de concept** : l'appartement moderne est abandonné au profit des Backrooms (niveau jaune), 30 × 30 m, plan fixe, exploration libre sans fin |
 | 04/12 | Ambiance plus sombre et néons sans grésillement (réglages de Thomas, repris dans le générateur) |
 | 04/12 | Le labyrinthe est généré avec l'algorithme du tutoriel « Maze 2 » de Catlike Coding (MIT-0) ; zones fixes conservées, cul-de-sac du capitaine ajouté |
+| 04/12 | **Assemblage final** de `Main.unity` : `Structure` + `DecorBackrooms` en (0, 0, 0), `VR Setup` au départ (0,8 ; 0 ; 13,5) regard vers l'est, ambiance et brouillard, objets de test retirés |
