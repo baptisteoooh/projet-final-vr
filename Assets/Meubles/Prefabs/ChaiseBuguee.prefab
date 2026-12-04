@@ -123,34 +123,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1184862491029323069, guid: 3e5ff502dd0484b43809e79d17ebc3ad, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 4575346546362256407}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3e5ff502dd0484b43809e79d17ebc3ad, type: 3}
 --- !u!4 &364643645967832800 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1962068075743078279, guid: 3e5ff502dd0484b43809e79d17ebc3ad, type: 3}
   m_PrefabInstance: {fileID: 2176879032250462567}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1028133370077662298 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1184862491029323069, guid: 3e5ff502dd0484b43809e79d17ebc3ad, type: 3}
-  m_PrefabInstance: {fileID: 2176879032250462567}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &4575346546362256407
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1028133370077662298}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 55ca42077fead5342a66fb53f4581d91, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Glitch
-  pauseEntreGlitchs: {x: 3, y: 12}
-  dureeGlitch: {x: 0.08, y: 0.35}
-  amplitudePosition: 0.04
-  amplitudeRotation: 4
