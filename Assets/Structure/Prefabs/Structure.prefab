@@ -1335,7 +1335,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 00b09ce160a6a1f42b4ca88ecc1eaf87, type: 2}
+  - {fileID: 2100000, guid: f35e88cbd4cf6a345aaba1a04c1605c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7088,7 +7088,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 00b09ce160a6a1f42b4ca88ecc1eaf87, type: 2}
+  - {fileID: 2100000, guid: f35e88cbd4cf6a345aaba1a04c1605c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7883,7 +7883,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 00b09ce160a6a1f42b4ca88ecc1eaf87, type: 2}
+  - {fileID: 2100000, guid: f35e88cbd4cf6a345aaba1a04c1605c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8686,7 +8686,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2517373795718633284}
   - component: {fileID: 3001919716335293646}
-  - component: {fileID: 2218155208017299778}
   - component: {fileID: 7346919831592448431}
   m_Layer: 0
   m_Name: Lumiere_4_2
@@ -8721,7 +8720,7 @@ Light:
   serializedVersion: 12
   m_Type: 2
   m_Color: {r: 1, g: 0.96, b: 0.82, a: 1}
-  m_Intensity: 1.5
+  m_Intensity: 0.3
   m_Range: 8.5
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -8775,28 +8774,6 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
---- !u!114 &2218155208017299778
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1996156920173227702}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc200f5ea9107114588224323b567dc0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NeonGresillant
-  lumiere: {fileID: 3001919716335293646}
-  panneaux:
-  - {fileID: 5939832192027385420}
-  - {fileID: 8791069925426468456}
-  - {fileID: 2826567298639462840}
-  materiauAllume: {fileID: 2100000, guid: 00b09ce160a6a1f42b4ca88ecc1eaf87, type: 2}
-  materiauEteint: {fileID: 2100000, guid: f35e88cbd4cf6a345aaba1a04c1605c3, type: 2}
-  pauseEntreCrises: {x: 2, y: 9}
-  nombreDeClignotements: {x: 2, y: 7}
-  dureeClignotement: {x: 0.03, y: 0.15}
 --- !u!114 &7346919831592448431
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17405,7 +17382,6 @@ GameObject:
   m_Component:
   - component: {fileID: 3563851497816194884}
   - component: {fileID: 1065010823785906472}
-  - component: {fileID: 151450270712441312}
   - component: {fileID: 7985085826477648040}
   m_Layer: 0
   m_Name: Lumiere_1_0
@@ -17440,7 +17416,7 @@ Light:
   serializedVersion: 12
   m_Type: 2
   m_Color: {r: 1, g: 0.96, b: 0.82, a: 1}
-  m_Intensity: 1.5
+  m_Intensity: 0.3
   m_Range: 8.5
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -17494,29 +17470,6 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
---- !u!114 &151450270712441312
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4442128207841892746}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc200f5ea9107114588224323b567dc0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NeonGresillant
-  lumiere: {fileID: 1065010823785906472}
-  panneaux:
-  - {fileID: 4148647878491295327}
-  - {fileID: 849165856376061140}
-  - {fileID: 4126604973848365384}
-  - {fileID: 1051456465363243078}
-  materiauAllume: {fileID: 2100000, guid: 00b09ce160a6a1f42b4ca88ecc1eaf87, type: 2}
-  materiauEteint: {fileID: 2100000, guid: f35e88cbd4cf6a345aaba1a04c1605c3, type: 2}
-  pauseEntreCrises: {x: 2, y: 9}
-  nombreDeClignotements: {x: 2, y: 7}
-  dureeClignotement: {x: 0.03, y: 0.15}
 --- !u!114 &7985085826477648040
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19378,7 +19331,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 00b09ce160a6a1f42b4ca88ecc1eaf87, type: 2}
+  - {fileID: 2100000, guid: f35e88cbd4cf6a345aaba1a04c1605c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -25648,7 +25601,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 00b09ce160a6a1f42b4ca88ecc1eaf87, type: 2}
+  - {fileID: 2100000, guid: f35e88cbd4cf6a345aaba1a04c1605c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -27003,7 +26956,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 00b09ce160a6a1f42b4ca88ecc1eaf87, type: 2}
+  - {fileID: 2100000, guid: f35e88cbd4cf6a345aaba1a04c1605c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -31274,7 +31227,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 00b09ce160a6a1f42b4ca88ecc1eaf87, type: 2}
+  - {fileID: 2100000, guid: f35e88cbd4cf6a345aaba1a04c1605c3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
