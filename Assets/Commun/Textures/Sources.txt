@@ -1,0 +1,14 @@
+Sources des textures
+====================
+
+Textures téléchargées sur ambientCG (https://ambientcg.com), licence CC0 (libre, sans obligation de citation).
+Version 1K-JPG, on garde la couleur (Color) et la normal map (NormalGL).
+
+- Papier peint : Wallpaper001A   https://ambientcg.com/a/Wallpaper001A   (teinté en jaune dans le matériau PapierPeint)
+- Moquette     : Carpet011       https://ambientcg.com/a/Carpet011
+- Plafond      : OfficeCeiling001 https://ambientcg.com/a/OfficeCeiling001 (tiling 1/3,6 pour des dalles de 60 cm)
+- Bois         : Wood092         https://ambientcg.com/a/Wood092         (chaises, gouvernails)
+- Carton       : Cardboard002    https://ambientcg.com/a/Cardboard002    (cartons)
+
+Faits par nous : panneaux des néons (Neon_Couleur, Neon_Emission) et taches d'humidité (TacheHumidite).
+Image du capitaine Clarks : CapitaineClarks.png (fournie par Thomas).
