@@ -19,3 +19,8 @@ Voir [PLAN.md](PLAN.md) pour le concept, la répartition et les conventions.
 
 - Génération du labyrinthe adaptée du tutoriel [« Maze 2 »](https://catlikecoding.com/unity/tutorials/prototypes/maze-2/)
   de [Catlike Coding](https://catlikecoding.com) (Jasper Flick), licence MIT No Attribution
+- Textures du papier peint, de la moquette et du plafond : [ambientCG](https://ambientcg.com)
+  (Wallpaper001A, Carpet011, OfficeCeiling001), licence CC0
+- Chaise et lampadaire : ressources du cours Unity Learn *Create with VR* (VR Development Pathway),
+  `Chair_Rustic_LightBrown` et `Lamp_Floor_Square`
+- Détail des sources : `Assets/Commun/Textures/Sources.txt`

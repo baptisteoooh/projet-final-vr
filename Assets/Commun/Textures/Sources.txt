@@ -1,0 +1,18 @@
+Sources des ressources
+======================
+
+Textures des surfaces : ambientCG (https://ambientcg.com), licence CC0 (libre, sans obligation de citation).
+Version 1K-JPG, on garde la couleur (Color) et la normal map (NormalGL).
+
+- Papier peint : Wallpaper001A    https://ambientcg.com/a/Wallpaper001A    (teinté en jaune dans le matériau PapierPeint)
+- Moquette     : Carpet011        https://ambientcg.com/a/Carpet011
+- Plafond      : OfficeCeiling001 https://ambientcg.com/a/OfficeCeiling001 (tiling 1/3,6 pour des dalles de 60 cm)
+
+Meubles : ressources du cours Unity Learn « Create with VR » (VR Development Pathway), dossier _Course Library
+du VR Room Project, copiées dans Assets/Meubles/Pathway/ :
+- Chaise : Chair_Rustic_LightBrown (modèle Chair_Rustic.fbx)
+- Lampadaire : Lamp_Floor_Square (modèle Lamp_Floor_1.fbx), avec une Point Light ajoutée dans l'abat-jour
+- Matériau Material_Main et texture InteriorColourSwatch.png
+
+Faits par nous : panneaux des néons (Neon_Couleur, Neon_Emission) et taches d'humidité (TacheHumidite).
+Image du capitaine Clarks : CapitaineClarks.png (fournie par Thomas).
