@@ -23,4 +23,5 @@ Voir [PLAN.md](PLAN.md) pour le concept, la répartition et les conventions.
   (Wallpaper001A, Carpet011, OfficeCeiling001), licence CC0
 - Chaise et lampadaire : ressources du cours Unity Learn *Create with VR* (VR Development Pathway),
   `Chair_Rustic_LightBrown` et `Lamp_Floor_Square`
+- Panneau « Wet Floor » : [Poly Haven](https://polyhaven.com/a/WetFloorSign_01) (Fran Calvente), licence CC0
 - Détail des sources : `Assets/Commun/Textures/Sources.txt`

@@ -14,5 +14,8 @@ du VR Room Project, copiées dans Assets/Meubles/Pathway/ :
 - Lampadaire : Lamp_Floor_Square (modèle Lamp_Floor_1.fbx), avec une Point Light ajoutée dans l'abat-jour
 - Matériau Material_Main et texture InteriorColourSwatch.png
 
+Panneau « Wet Floor » : Poly Haven (https://polyhaven.com/a/WetFloorSign_01), auteur Fran Calvente, licence CC0.
+Version 1k (modèle FBX, couleur, normal map, rugosité), dans Assets/Meubles/PolyHaven/WetFloorSign_01/.
+
 Faits par nous : panneaux des néons (Neon_Couleur, Neon_Emission) et taches d'humidité (TacheHumidite).
 Image du capitaine Clarks : CapitaineClarks.png (fournie par Thomas).
