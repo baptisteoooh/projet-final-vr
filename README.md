@@ -1,6 +1,6 @@
 # Projet Final Unity — VR
 
-Projet de réalité virtuelle développé avec Unity : exploration des **Backrooms** (niveau jaune), un espace liminal de couloirs jaunes, de moquette humide et de néons qui grésillent.
+Projet de réalité virtuelle développé avec Unity : exploration des **Backrooms** (niveau jaune), un espace liminal de couloirs jaunes, de moquette humide et de néons blafards.
 
 Voir [PLAN.md](PLAN.md) pour le concept, la répartition et les conventions.
 
@@ -14,3 +14,8 @@ Voir [PLAN.md](PLAN.md) pour le concept, la répartition et les conventions.
 1. Cloner le dépôt
 2. Ouvrir le dossier avec Unity Hub (version ci-dessus)
 3. Ouvrir la scène `Assets/Scenes/Main.unity`
+
+## Crédits
+
+- Génération du labyrinthe adaptée du tutoriel [« Maze 2 »](https://catlikecoding.com/unity/tutorials/prototypes/maze-2/)
+  de [Catlike Coding](https://catlikecoding.com) (Jasper Flick), licence MIT No Attribution
